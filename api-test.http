@@ -1,0 +1,13 @@
+### 測試新增交易紀錄 API
+POST http://localhost:8080/api/v1/trades
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "symbol":"NIKKEI225",
+  "direction":"SHORT",
+  "entryPrice":33247,
+  "entryReason":"測試盈虧比設定",
+  "emotionState":"冷靜"
+
+}
