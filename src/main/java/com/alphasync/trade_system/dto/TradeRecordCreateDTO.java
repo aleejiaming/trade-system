@@ -1,7 +1,5 @@
 package com.alphasync.trade_system.dto;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
 import java.math.BigDecimal;
@@ -9,18 +7,13 @@ import java.math.BigDecimal;
 @Data
 public class TradeRecordCreateDTO {
 
-    @NotNull(message = "使用者ID不能為空")
-    private Long userId;
-
-    @NotBlank(message = "交易標的不能為空")
-    private String symbol;
-
-    @NotBlank(message = "方向不能為空 (LONG/SHORT)")
+    private Long userId; // 你實作檔裡有用到這個
     private String direction;
-
-    @NotNull(message = "進場點位不能為空")
+    private String symbol;
     private BigDecimal entryPrice;
-
+    private BigDecimal exitPrice;
     private String entryReason;
+    private BigDecimal riskRewardRatio;
     private String emotionState;
+    private Integer pnlPoints;
 }
